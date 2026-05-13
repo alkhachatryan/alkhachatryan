@@ -9,6 +9,10 @@
 ## About me 
 Laravel, Python, NodeJS and Embedded C developer. Linux lover. Open-source development enthusiast.
 
+## Interesting stats
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alkhachatryan&theme=aura)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alkhachatryan&theme=aura)
+![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=alkhachatryan&theme=aura)
 
 ## Github Trophies
 ![trophy](https://github-profile-trophy.vercel.app/?username=alkhachatryan)
@@ -23,10 +27,3 @@ Laravel, Python, NodeJS and Embedded C developer. Linux lover. Open-source devel
 ![My Things](https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,sqlite,elasticsearch)
 
 ![My Things](https://skillicons.dev/icons?i=postman,discord,vscode,pycharm,phpstorm,selenium)
-
-### Interesting stats
-
-![Alexey's GitHub stats](https://github-readme-stats.vercel.app/api?username=alkhachatryan&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alkhachatryan&layout=donut)
-
-
