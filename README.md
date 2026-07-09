@@ -7,15 +7,14 @@
 
 
 ## About me 
+Founder of https://jobs-radar.com
+
 Laravel, Python, NodeJS and Embedded C developer. Linux lover. Open-source development enthusiast.
 
 ## Interesting stats
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alkhachatryan&theme=aura)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alkhachatryan&theme=aura)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=alkhachatryan&theme=aura)
-
-## Github Trophies
-![trophy](https://github-profile-trophy.vercel.app/?username=alkhachatryan)
 
 ## Things I do
 ![My Things](https://skillicons.dev/icons?i=py,laravel,nodejs,c,bash,php,js,cpp,arduino,django,react)
