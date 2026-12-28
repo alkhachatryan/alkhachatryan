@@ -12,17 +12,8 @@ Founder of https://jobs-radar.com
 Laravel, Python, NodeJS and Embedded C developer. Linux lover. Open-source development enthusiast.
 
 ## Interesting stats
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alkhachatryan&theme=aura)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alkhachatryan&theme=aura)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=alkhachatryan&theme=aura)
+<img src="https://khachatryan.dev/github/overview" width="840" alt="GitHub overview: contributions, pull requests, commits, stars">
+<img src="https://khachatryan.dev/github/activity" width="415" alt="Contributions per month"> <img src="https://khachatryan.dev/github/languages" width="415" alt="Languages I ship">
 
 ## Things I do
-![My Things](https://skillicons.dev/icons?i=py,laravel,nodejs,c,bash,php,js,cpp,arduino,django,react)
-
-![My Things](https://skillicons.dev/icons?i=linux,ubuntu,kali,raspberrypi,debian)
-
-![My Things](https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,cloudflare,gcp,sentry)
-
-![My Things](https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,sqlite,elasticsearch)
-
-![My Things](https://skillicons.dev/icons?i=postman,discord,vscode,pycharm,phpstorm,selenium)
+![Laravel, PHP, Python, Node.js, C, Arduino, PostgreSQL, Redis, Docker, Linux, AWS, Cloudflare](https://skillicons.dev/icons?i=laravel,php,python,nodejs,c,arduino,postgres,redis,docker,linux,aws,cloudflare)
