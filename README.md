@@ -18,4 +18,11 @@ Laravel, Python, NodeJS and Embedded C developer. Linux lover. Open-source devel
 </p>
 
 ## Things I do
-![Laravel, PHP, Python, Node.js, C, Arduino, PostgreSQL, Redis, Docker, Linux, AWS, Cloudflare](https://skillicons.dev/icons?i=laravel,php,python,nodejs,c,arduino,postgres,redis,docker,linux,aws,cloudflare)
+<p>
+<a href="https://khachatryan.dev/github/stack.svg"><img src="https://khachatryan.dev/github/stack.svg" width="840" alt="Languages, frameworks, infrastructure, data, AI and tools I work with"></a>
+</p>
+
+## AI pipelines
+<p>
+<a href="https://khachatryan.dev/github/pipelines.svg"><img src="https://khachatryan.dev/github/pipelines.svg" width="840" alt="AI pipelines I built: Statoverse turns one message into a finished video, Jobs Radar turns live job data into a ready post"></a>
+</p>
