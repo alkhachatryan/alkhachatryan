@@ -12,8 +12,10 @@ Founder of https://jobs-radar.com
 Laravel, Python, NodeJS and Embedded C developer. Linux lover. Open-source development enthusiast.
 
 ## Interesting stats
+<p>
 <img src="https://khachatryan.dev/github/overview" width="840" alt="GitHub overview: contributions, pull requests, commits, stars">
 <img src="https://khachatryan.dev/github/activity" width="415" alt="Contributions per month"> <img src="https://khachatryan.dev/github/languages" width="415" alt="Languages I ship">
+</p>
 
 ## Things I do
 ![Laravel, PHP, Python, Node.js, C, Arduino, PostgreSQL, Redis, Docker, Linux, AWS, Cloudflare](https://skillicons.dev/icons?i=laravel,php,python,nodejs,c,arduino,postgres,redis,docker,linux,aws,cloudflare)
